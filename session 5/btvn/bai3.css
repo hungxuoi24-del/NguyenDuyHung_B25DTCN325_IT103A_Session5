@@ -1,0 +1,15 @@
+h1 {
+    color:#1e90ff ;
+}
+.m{
+    text-align: center;
+}
+#a{
+    text-decoration:line-through underline;
+}
+#b{
+   letter-spacing: 2px; 
+}
+*{
+    background-color: #f4f4f9 ;
+}

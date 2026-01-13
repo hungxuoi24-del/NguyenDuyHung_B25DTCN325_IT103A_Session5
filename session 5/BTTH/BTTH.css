@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(247, 251, 253);
+}
+.title{
+    color: white;
+    background-color:rgb(48, 123, 244) ;
+    text-align: center;
+}
+h2{
+    color: rgb(0, 98, 255);
+}
+span{
+    color: rgb(42, 102, 206);
+    font-style: italic;
+}
+#no{
+    font-style: italic;
+    color: red;
+}
+.li:hover{
+    color:rgb(0, 98, 255) ;
+}
+a:visited{
+    color: rgb(3, 40, 189);
+}
+a:hover{
+    color: rgb(2, 2, 47);
+}

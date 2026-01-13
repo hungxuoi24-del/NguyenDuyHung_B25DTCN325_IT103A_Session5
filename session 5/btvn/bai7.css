@@ -1,0 +1,19 @@
+*{
+    text-align: center;
+}
+.title{
+    color: blue;
+    background-color: rgb(209, 209, 209);
+}
+h2 {
+    color: rgb(36, 188, 222);
+}
+#m{
+    color: red;
+}
+#h{
+    font-style: italic ;
+}
+#b{
+    text-decoration: underline;
+}
